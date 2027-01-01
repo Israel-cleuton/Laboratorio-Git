@@ -1,2 +1,2 @@
 meu primeiro laboratorio git
-estou aprendendo a trablahar com branches
+estou aprendendo a trabalhar com branches
